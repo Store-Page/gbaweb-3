@@ -166,6 +166,8 @@ function syncDownloadedGameToUrl(game) {
 
 // Popular games list - will be prioritized at the top
 const POPULAR_GAMES = [
+  "Contra &#8211; The Alien Wars",
+  "Contra Advance &#8211; The Alien Wars EX",
   "Pokemon - Emerald Version",
   "Pokemon - Fire Red Version (V1.1)",
   "Pokemon Ultra Violet (1.22) LSA (Fire Red Hack)",
